@@ -8,7 +8,7 @@ It combines AI-assisted product discovery, retailer trust checks, backend-enforc
 
 **The core idea:** Let AI shop for you, but never let it spend beyond the rules you set.
 
-##  Key Features ✨
+##  Key Features 
 
 - **AI-Powered Shopping:** Interpret natural-language shopping requests using Groq, with Gemini fallback.
 
@@ -28,7 +28,7 @@ It combines AI-assisted product discovery, retailer trust checks, backend-enforc
 
 - **Dashboard:** Monitor spending, pending approvals, and blocked transactions.
 
-##  System Architecture 🏗️
+##  System Architecture 
 
 AgentCart uses a full-stack architecture in which the frontend communicates with a backend API that coordinates AI interpretation, product discovery, spending policy enforcement, and payment processing.
 
@@ -61,7 +61,7 @@ AgentCart uses a full-stack architecture in which the frontend communicates with
 
 **Important:** Spending policies are enforced by the backend, not merely by frontend warnings or AI-generated recommendations.
 
-##  Trust, Security & Approval Design 🔐
+##  Trust, Security & Approval Design 
 
 AgentCart separates AI recommendations from payment authorization.
 
@@ -75,7 +75,7 @@ AgentCart separates AI recommendations from payment authorization.
 
 *Note: AgentCart is a hackathon prototype using PayPal Sandbox. It is not a production-ready financial authorization platform.*
 
-##  Getting Started 🚀
+##  Getting Started 
 
 ### Prerequisites
 
@@ -159,7 +159,7 @@ The frontend and backend should both be running.
 
 **Note:** PayPal integration uses Sandbox credentials for testing. No real-money transactions are processed.
 
-## 🌐 Live Demo
+##  Live Demo
 
 - **Application:** https://agentcart-phi.vercel.app/
 - **Source Code:** https://github.com/karanthashika/AgentCart
